@@ -1,110 +1,600 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Mohammed El Aouni | Cybersecurity Portfolio</title>
-<meta content="Mohammed El Aouni | Cybersecurity Portfolio" property="og:title"/>
-<meta content="Mohammed El Aouni — MSc student in Information Security and Cryptology. SOC, Blue Team, network security and Python. Seeking a six-month internship from February 2027." property="og:description"/>
-<meta content="website" property="og:type"/>
-<meta content="Mohammed El Aouni — MSc student in Information Security and Cryptology. SOC, Blue Team, network security and Python. Seeking a six-month internship from February 2027." name="description"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="style.css" rel="stylesheet"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mohammed El Aouni | Cybersecurity Portfolio</title>
+  <meta property="og:title" content="Mohammed El Aouni | Cybersecurity Portfolio">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Mohammed El Aouni — MSc student in Information Security and Cryptology. SOC, Blue Team, network security and Python. Seeking a six-month internship from February 2027.">
+  <meta name="description" content="Mohammed El Aouni — MSc student in Information Security and Cryptology. SOC, Blue Team, network security and Python. Seeking a six-month internship from February 2027.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Zoom du portrait à l'intérieur du cadre existant */
+    #home .photo-ring {
+      overflow: hidden;
+    }
+
+    #home .photo-ring > img {
+      object-fit: cover;
+      transform: scale(1.12);
+      transform-origin: 50% 42%;
+    }
+
+    #skills .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+      align-items: stretch;
+    }
+
+    #skills .skill-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.8em;
+    }
+
+    #skills .skill-top h3 {
+      margin: 0;
+      font: inherit;
+      font-weight: 600;
+    }
+
+    #skills .skill > p {
+      margin: 0.85em 0 0.65em;
+      line-height: 1.55;
+    }
+
+    #skills .skill-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3em 0.45em;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    #skills .skill-tools li {
+      padding: 0.14em 0.55em;
+      border: 1px solid currentColor;
+      border-radius: 0.4em;
+      font-size: 0.88em;
+      line-height: 1.4;
+    }
+  </style>
 </head>
-<body><a class="skip-link" href="#home">Skip to content</a>
-<!-- ===== Header / Navbar ===== -->
-<header class="header" id="header">
-<a class="logo" href="#home">Mohammed<span>.</span></a>
-<nav class="navbar" id="navbar">
-<a class="active" href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#journey">Journey</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
-<button aria-controls="navbar" aria-expanded="false" aria-label="Open menu" class="menu-btn" id="menuBtn">
-<span></span><span></span><span></span>
-</button>
-</header>
-<!-- ===== Hero ===== -->
-<section class="home" id="home">
-<div class="home-content reveal">
-<h1>Hi, I'm <span>Mohammed El Aouni</span></h1>
-<h3 class="typing-line">I focus on <span class="typed-text" id="typedText">defensive security</span><span aria-hidden="true" class="caret">|</span></h3>
-<p>Second-year MSc student in Information Security and Cryptology at FST Al Hoceima, seeking a six-month final-year internship from February 2027 in SOC operations, threat detection, incident response or infrastructure security.</p>
-<div class="btn-row">
-<a class="btn" href="mailto:m.elaouni.org@gmail.com">Contact Me</a>
-<a class="btn btn-ghost" download="" href="assets/CV_EL_AOUNI_Mohammed.pdf">Download CV (FR)</a>
-</div>
-<div class="socials">
-<a aria-label="LinkedIn" href="https://www.linkedin.com/in/mohammed-el-aouni-2a277b335/" rel="noopener" target="_blank">
-<svg fill="currentColor" viewbox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg>
-</a>
-<a aria-label="GitHub" href="https://github.com/elaouni-mohammed-fw" rel="noopener" target="_blank">
-<svg fill="currentColor" viewbox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.11-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.15c0 .3.2.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path></svg>
-</a>
-<a aria-label="Email" href="mailto:m.elaouni.org@gmail.com">
-<svg fill="currentColor" viewbox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"></path></svg>
-</a>
-</div>
-</div>
-<div class="home-photo reveal">
-<div class="photo-ring">
-<img alt="Portrait of Mohammed El Aouni" height="290" src="assets/photo.png" width="290"/>
-</div>
-</div>
-</section>
-<!-- ===== About ===== -->
-<section class="about" id="about">
-<h2 class="heading reveal">About <span>Me</span></h2>
-<div class="about-card reveal"><p>I'm a second-year MSc student in <strong>Information Security and Cryptology</strong> based in <strong>Al Hoceima, Morocco</strong>, focused on defensive security: SOC operations, threat detection and incident response.</p><p>Hands-on project experience with <strong>Wazuh</strong>, <strong>Zabbix</strong>, <strong>pfSense</strong>, <strong>Python</strong>, <strong>Linux</strong>, <strong>Docker</strong> and <strong>Windows Server / Active Directory</strong>. My studies also cover cryptography, network security and the fundamentals of <strong>Microsoft Azure</strong>.</p><p>Languages: Arabic (native), French (B2), English (B1).</p></div>
-</section>
-<!-- ===== Journey ===== -->
-<section class="journey" id="journey">
-<h2 class="heading reveal">My <span>Journey</span></h2>
-<div class="timeline"><div class="timeline-item reveal"><span class="date">2022 – 2025</span><div class="timeline-card"><h3>BSc in Data Engineering &amp; Software Development</h3><h4>FST Al Hoceima</h4><p>Built a foundation in programming, databases and data processing. Completed a weather-data ETL pipeline as my final-year project.</p></div></div><div class="timeline-item reveal"><span class="date">2025 – 2027</span><div class="timeline-card"><h3>MSc in Information Security &amp; Cryptology</h3><h4>FST Al Hoceima</h4><p>Currently in the second year, focusing on cybersecurity and cryptology. Expected graduation: July 2027.</p></div></div><div class="timeline-item reveal"><span class="date">September 2026</span><div class="timeline-card"><h3>Secure Virtualized Network Infrastructure</h3><h4>Academic project</h4><p>Deployed AD, DNS, DHCP, GPOs, VLANs and filtering rules. Monitored four hosts and resolved three simulated incidents involving NAT, NTP/Kerberos and DHCP.</p></div></div><div class="timeline-item reveal highlight"><span class="date">February 2027</span><div class="timeline-card"><h3>Seeking a Final-Year Internship</h3><h4>6 months, from February 2027</h4><p>Looking for an internship in SOC operations, threat detection, incident response or infrastructure security — in Morocco or France.</p></div></div></div>
-</section>
-<!-- ===== Skills ===== -->
-<section class="skills" id="skills">
-<h2 class="heading reveal">My <span>Skills</span></h2>
-<div class="skills-grid"><div class="skill reveal"><div class="skill-top" title="Indicative proficiency estimate"><span>Python</span><span class="skill-label">75%</span></div><div aria-hidden="true" class="bar"><div class="fill" data-level="75" style="width: 75%;"></div></div></div><div class="skill reveal"><div class="skill-top" title="Indicative proficiency estimate"><span>Linux</span><span class="skill-label">70%</span></div><div aria-hidden="true" class="bar"><div class="fill" data-level="70" style="width: 70%;"></div></div></div><div class="skill reveal"><div class="skill-top" title="Indicative proficiency estimate"><span>Wazuh / SOC</span><span class="skill-label">65%</span></div><div aria-hidden="true" class="bar"><div class="fill" data-level="65" style="width: 65%;"></div></div></div><div class="skill reveal"><div class="skill-top" title="Indicative proficiency estimate"><span>Zabbix</span><span class="skill-label">65%</span></div><div aria-hidden="true" class="bar"><div class="fill" data-level="65" style="width: 65%;"></div></div></div><div class="skill reveal"><div class="skill-top" title="Indicative proficiency estimate"><span>pfSense / TCP/IP / VLAN</span><span class="skill-label">75%</span></div><div aria-hidden="true" class="bar"><div class="fill" data-level="75" style="width: 75%;"></div></div></div><div class="skill reveal"><div class="skill-top" title="Indicative proficiency estimate"><span>Docker</span><span class="skill-label">65%</span></div><div aria-hidden="true" class="bar"><div class="fill" data-level="65" style="width: 65%;"></div></div></div><div class="skill reveal"><div class="skill-top" title="Indicative proficiency estimate"><span>Windows Server / AD</span><span class="skill-label">75%</span></div><div aria-hidden="true" class="bar"><div class="fill" data-level="75" style="width: 75%;"></div></div></div><div class="skill reveal"><div class="skill-top" title="Indicative proficiency estimate"><span>Microsoft Azure</span><span class="skill-label">40%</span></div><div aria-hidden="true" class="bar"><div class="fill" data-level="40" style="width: 40%;"></div></div></div></div>
-<p class="practice-note">Preparing for CompTIA Security+ and eJPT · Practice on TryHackMe, Hack The Box and CTF challenges.</p></section>
-<!-- ===== Projects ===== -->
-<section class="projects" id="projects">
-<h2 class="heading reveal">My <span>Projects</span></h2>
-<div class="project-grid"><article class="project-card reveal"><h3>Mini-SOC — Monitoring &amp; Incident Detection</h3><p>Centralized Windows/Linux security logs, configured alerts and tested detection scenarios in a laboratory environment.</p><div class="tags"><span>Wazuh</span><span>Sysmon</span><span>Windows / Linux</span><span>Docker</span><span>MITRE ATT&amp;CK</span></div></article><article class="project-card reveal"><h3>Active Directory Security Monitor</h3><p>Developed a desktop application for account management, Windows event monitoring and security alerts on at-risk accounts.</p><div class="tags"><span>Python</span><span>Kivy</span><span>LDAP / LDAPS</span><span>Windows Server</span><span>Event Logs</span></div></article><article class="project-card reveal"><h3>Oracle Database Security Audit</h3><p>Reviewed accounts, privileges and audit logs, and generated reports with security recommendations.</p><div class="tags"><span>Oracle Database</span><span>SQL</span><span>Python</span><span>Streamlit</span><span>Unified Auditing</span></div></article></div>
-</section>
-<!-- ===== Contact ===== -->
-<section class="contact" id="contact">
-<h2 class="heading reveal">Contact <span>Me</span></h2>
-<div class="contact-wrap reveal">
-<form class="contact-form" id="contactForm">
-<div class="field-row">
-<input aria-label="Your name" autocomplete="name" id="cfName" name="name" placeholder="Your name" required="" type="text"/>
-<input aria-label="Your email" autocomplete="email" id="cfEmail" name="email" placeholder="Your email" required="" type="email"/>
-</div>
-<textarea aria-label="Your message" id="cfMsg" name="message" placeholder="Your message" required="" rows="6"></textarea>
-<button class="btn" type="submit">Send Message</button>
-<p class="form-note" id="formNote" role="status">Opens your email app. Review and send the message there.</p>
-</form>
-<div class="contact-direct">
-<p>Prefer email? Reach me directly:</p>
-<a class="direct-link" href="mailto:m.elaouni.org@gmail.com">m.elaouni.org@gmail.com</a>
-<a class="direct-link" href="tel:+212652125740">+212 6 52 12 57 40</a>
-</div>
-</div>
-</section>
-<!-- ===== Footer ===== -->
-<footer class="footer">
-<p>© <span id="year">2026</span> Mohammed El Aouni</p>
-<a aria-label="Back to top" class="to-top" href="#home">
-<svg fill="currentColor" viewbox="0 0 24 24"><path d="M12 4l-8 8h5v8h6v-8h5z"></path></svg>
-</a>
-</footer>
-<script src="script.js"></script>
+
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <a class="logo" href="#home">Mohammed<span>.</span></a>
+
+    <nav class="navbar" id="navbar">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" type="button"
+            aria-controls="navbar" aria-expanded="false" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Home -->
+  <section class="home" id="home">
+    <div class="home-content reveal">
+      <h1>Hi, I'm <span>Mohammed El Aouni</span></h1>
+
+      <h3 class="typing-line">
+        I focus on <span class="typed-text" id="typedText">defensive security</span><span class="caret" aria-hidden="true">|</span>
+      </h3>
+
+      <p>
+        Second-year MSc student in Information Security and Cryptology at FST Al Hoceima,
+        seeking a six-month final-year internship from February 2027 in SOC operations,
+        threat detection, incident response or infrastructure security.
+      </p>
+
+      <div class="btn-row">
+        <a class="btn" href="mailto:elaouni.mohammed.pro@gmail.com">Contact Me</a>
+        <a class="btn btn-ghost" href="assets/CV_EL_AOUNI_Mohammed.pdf" download>Download CV (FR)</a>
+      </div>
+
+      <div class="socials">
+        <a aria-label="LinkedIn" href="https://www.linkedin.com/in/mohammed-el-aouni-2a277b335/"
+           target="_blank" rel="noopener">
+          <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path>
+          </svg>
+        </a>
+
+        <a aria-label="GitHub" href="https://github.com/elaouni-mohammed-fw"
+           target="_blank" rel="noopener">
+          <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.11-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.15c0 .3.2.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+          </svg>
+        </a>
+
+        <a aria-label="Email" href="mailto:elaouni.mohammed.pro@gmail.com">
+          <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="home-photo reveal">
+      <div class="photo-ring">
+        <img src="assets/photo.png" alt="Portrait of Mohammed El Aouni"
+             width="290" height="290">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2 class="heading reveal">About <span>Me</span></h2>
+
+    <div class="about-card reveal">
+      <p>
+        I'm a second-year MSc student in <strong>Information Security and Cryptology</strong>
+        at FST Al Hoceima, Morocco. My work focuses on <strong>SOC analysis</strong>
+        and <strong>web application security</strong>.
+      </p>
+      <p>
+        In my <strong>Mini-SOC</strong> lab, I used Wazuh and Sysmon to investigate
+        Windows events and validate detections for file changes. I connected Wazuh
+        to Shuffle to enrich alerts with VirusTotal results and automate ticket creation.
+      </p>
+      <p>
+        For <strong>SecureShop</strong>, an e-commerce application I built with FastAPI
+        and PostgreSQL, I combined <strong>static testing with Semgrep (SAST)</strong>
+        and <strong>dynamic testing with OWASP ZAP (DAST)</strong>. I used the OWASP
+        Web Security Testing Guide to structure my review of authentication and API
+        access controls.
+      </p>
+      <p>
+        I'm seeking a <strong>six-month final-year internship starting in February 2027</strong>
+        in Morocco or France, as a SOC analyst intern or a web application security intern.
+      </p>
+      <p>Languages: Arabic (native), French (B2), English (B1).</p>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section class="journey" id="journey">
+    <h2 class="heading reveal">My <span>Journey</span></h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <span class="date">2022 – 2025</span>
+        <div class="timeline-card">
+          <h3>BSc in Data Engineering &amp; Software Development</h3>
+          <h4>FST Al Hoceima</h4>
+          <p>Built a foundation in programming, databases and data processing.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <span class="date">2025 – 2027</span>
+        <div class="timeline-card">
+          <h3>MSc in Information Security &amp; Cryptology</h3>
+          <h4>FST Al Hoceima</h4>
+          <p>
+            Currently in the second year, focusing on cybersecurity and cryptology.
+            Expected graduation: July 2027.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <span class="date">March – April 2026</span>
+        <div class="timeline-card">
+          <h3>Secure Virtualized Network Infrastructure</h3>
+          <h4>Academic project</h4>
+          <p>
+            Segmented a virtual network with VLANs and OPNsense, validated connectivity
+            and DNS, and designed three troubleshooting scenarios involving NAT,
+            NTP/Kerberos and DHCP.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal highlight">
+        <span class="date">February 2027</span>
+        <div class="timeline-card">
+          <h3>Seeking a Final-Year Internship</h3>
+          <h4>6 months, from February 2027</h4>
+          <p>
+            Looking for an internship in SOC operations, threat detection, incident
+            response or infrastructure security — in Morocco or France.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+    <h2 class="heading reveal">My <span>Skills</span></h2>
+
+    <div class="skills-grid">
+      <article class="skill reveal">
+        <div class="skill-top">
+          <h3>SOC analysis &amp; alert investigation</h3>
+          <span class="skill-label" title="Indicative proficiency">65%</span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="fill" data-level="65" style="width: 65%;"></div>
+        </div>
+        <p>
+          Review SIEM alerts, correlate Windows events and use endpoint logs to
+          understand what triggered a detection. Automate alert enrichment,
+          ticket creation and notifications.
+        </p>
+        <ul class="skill-tools">
+          <li>Wazuh SIEM/XDR</li>
+          <li>Sysmon</li>
+          <li>Windows Event Logs</li>
+          <li>Shuffle SOAR</li>
+          <li>VirusTotal</li>
+          <li>MITRE ATT&amp;CK</li>
+        </ul>
+      </article>
+
+      <article class="skill reveal">
+        <div class="skill-top">
+          <h3>Web &amp; API security testing</h3>
+          <span class="skill-label" title="Indicative proficiency">70%</span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="fill" data-level="70" style="width: 70%;"></div>
+        </div>
+        <p>
+          <strong>SAST:</strong> analyze source code with Semgrep and review flagged
+          findings in context. <strong>DAST:</strong> test a running application with
+          OWASP ZAP and manually check authentication, sessions and access controls.
+        </p>
+        <ul class="skill-tools">
+          <li>Semgrep</li>
+          <li>SonarQube</li>
+          <li>OWASP ZAP</li>
+          <li>Burp Suite</li>
+          <li>OWASP WSTG</li>
+          <li>OWASP API Security Top 10</li>
+        </ul>
+      </article>
+
+      <article class="skill reveal">
+        <div class="skill-top">
+          <h3>Network security &amp; traffic analysis</h3>
+          <span class="skill-label" title="Indicative proficiency">75%</span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="fill" data-level="75" style="width: 75%;"></div>
+        </div>
+        <p>
+          Segment networks with VLANs, control traffic between segments and use
+          packet captures to investigate DNS, DHCP and connectivity issues.
+        </p>
+        <ul class="skill-tools">
+          <li>Wireshark</li>
+          <li>OPNsense</li>
+          <li>Suricata</li>
+          <li>Snort</li>
+          <li>GNS3</li>
+          <li>Zabbix</li>
+        </ul>
+      </article>
+
+      <article class="skill reveal">
+        <div class="skill-top">
+          <h3>Threat analysis &amp; security assessment</h3>
+          <span class="skill-label" title="Indicative proficiency">65%</span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="fill" data-level="65" style="width: 65%;"></div>
+        </div>
+        <p>
+          Use YARA rules to identify suspicious files. In lab assessments, inventory
+          exposed services and review Windows shares and Wi-Fi authentication settings.
+        </p>
+        <ul class="skill-tools">
+          <li>YARA</li>
+          <li>Nmap</li>
+          <li>Masscan</li>
+          <li>NetExec</li>
+          <li>Kismet</li>
+        </ul>
+      </article>
+
+      <article class="skill reveal">
+        <div class="skill-top">
+          <h3>Systems &amp; identity</h3>
+          <span class="skill-label" title="Indicative proficiency">75%</span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="fill" data-level="75" style="width: 75%;"></div>
+        </div>
+        <p>
+          Manage directory accounts and permissions, review authentication events
+          and use system logs to investigate access issues on Windows and Linux.
+        </p>
+        <ul class="skill-tools">
+          <li>Windows Server</li>
+          <li>Active Directory</li>
+          <li>LDAP/LDAPS</li>
+          <li>Linux</li>
+          <li>PowerShell</li>
+        </ul>
+      </article>
+
+      <article class="skill reveal">
+        <div class="skill-top">
+          <h3>Development &amp; security automation</h3>
+          <span class="skill-label" title="Indicative proficiency">75%</span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="fill" data-level="75" style="width: 75%;"></div>
+        </div>
+        <p>
+          Write scripts for repeatable tasks, build REST APIs backed by PostgreSQL
+          and integrate security checks into development workflows.
+        </p>
+        <ul class="skill-tools">
+          <li>Python</li>
+          <li>Bash</li>
+          <li>FastAPI</li>
+          <li>PostgreSQL</li>
+          <li>Docker</li>
+          <li>GitHub Actions</li>
+          <li>Trivy</li>
+        </ul>
+      </article>
+
+      <article class="skill reveal">
+        <div class="skill-top">
+          <h3>Cryptography</h3>
+          <span class="skill-label" title="Indicative proficiency">60%</span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="fill" data-level="60" style="width: 60%;"></div>
+        </div>
+        <p>
+          Study symmetric and public-key encryption, including how keys are used
+          for encryption and decryption in each model.
+        </p>
+        <ul class="skill-tools">
+          <li>AES</li>
+          <li>DES</li>
+          <li>RSA</li>
+          <li>ElGamal</li>
+        </ul>
+      </article>
+
+      <article class="skill reveal">
+        <div class="skill-top">
+          <h3>Machine learning</h3>
+          <span class="skill-label" title="Indicative proficiency">55%</span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="fill" data-level="55" style="width: 55%;"></div>
+        </div>
+        <p>
+          Study how tree-based models and neural networks classify data, including
+          random forests and convolutional neural networks.
+        </p>
+        <ul class="skill-tools">
+          <li>Random forests</li>
+          <li>Convolutional neural networks</li>
+        </ul>
+      </article>
+
+      <article class="skill reveal">
+        <div class="skill-top">
+          <h3>Information security standards</h3>
+          <span class="skill-label" title="Indicative proficiency">55%</span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="fill" data-level="55" style="width: 55%;"></div>
+        </div>
+        <p>
+          Understand the purpose of an information security management system
+          and how ISO/IEC 27001 connects security controls to identified risks.
+        </p>
+        <ul class="skill-tools">
+          <li>ISO/IEC 27001</li>
+        </ul>
+      </article>
+    </div>
+
+    <p class="practice-note">
+      <strong>Working style</strong> · Attention to detail · Analytical thinking ·
+      Technical curiosity · Teamwork · Initiative
+    </p>
+    <p class="practice-note">
+      Preparing for CompTIA Security+ and eJPT · Practice on TryHackMe,
+      Hack The Box and CTF challenges.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <h2 class="heading reveal">My <span>Projects</span></h2>
+
+    <div class="project-grid">
+      <article class="project-card reveal">
+        <h3>Mini-SOC — Detection and Alert Automation</h3>
+        <p>
+          Centralized Windows Server events in Wazuh and tested detection rules for
+          failed SSH logins, file changes and the EICAR test file. Automated VirusTotal
+          lookups, ticket creation and notifications in Shuffle.
+        </p>
+        <div class="tags">
+          <span>Wazuh 4.14.9</span>
+          <span>Sysmon</span>
+          <span>Shuffle SOAR</span>
+          <span>Docker Compose</span>
+          <span>GitHub Codespaces</span>
+          <span>Tailscale</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <h3>Active Directory Security Monitor</h3>
+        <p>
+          Developed a desktop application for account management, Windows event
+          monitoring and security alerts on at-risk accounts.
+        </p>
+        <div class="tags">
+          <span>Python</span>
+          <span>Kivy</span>
+          <span>LDAP / LDAPS</span>
+          <span>Windows Server</span>
+          <span>Event Logs</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <h3>Oracle Database Security Audit</h3>
+        <p>
+          Reviewed accounts, privileges and audit logs, and generated reports with
+          security recommendations.
+        </p>
+        <div class="tags">
+          <span>Oracle Database</span>
+          <span>SQL</span>
+          <span>Python</span>
+          <span>Streamlit</span>
+          <span>Unified Auditing</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <h3>Windows and Wi-Fi Security Assessment</h3>
+        <p>
+          Inventoried services and SMB shares on a Windows 10 lab system, audited
+          authentication on my own Wi-Fi network and used Scapy to study TCP and
+          ICMP responses.
+        </p>
+        <div class="tags">
+          <span>Kali Linux</span>
+          <span>Nmap</span>
+          <span>NetExec</span>
+          <span>Aircrack-ng</span>
+          <span>Scapy</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <h3>SecureShop — Web and API Security Audit</h3>
+        <p>
+          Built an e-commerce application with user authentication and REST APIs
+          for products and orders. Used STRIDE to model threats, then reviewed
+          the code and tested the application against OWASP WSTG guidance.
+        </p>
+        <div class="tags">
+          <span>FastAPI</span>
+          <span>PostgreSQL</span>
+          <span>Semgrep</span>
+          <span>OWASP ZAP</span>
+          <span>Trivy</span>
+          <span>Threat Dragon</span>
+          <span>GitHub Actions</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <h3>Zero Trust Network — Segmentation and IDS/IPS</h3>
+        <p>
+          Segmented a virtual network with VLANs and OPNsense. Validated routing,
+          NAT and DNS, prepared Suricata and Zabbix integration, and designed
+          troubleshooting scenarios for NAT, time synchronization and DHCP.
+        </p>
+        <div class="tags">
+          <span>GNS3</span>
+          <span>OPNsense</span>
+          <span>Windows Server 2019</span>
+          <span>Wireshark</span>
+          <span>Suricata</span>
+          <span>Zabbix</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2 class="heading reveal">Contact <span>Me</span></h2>
+
+    <div class="contact-wrap reveal">
+      <form class="contact-form" id="contactForm">
+        <div class="field-row">
+          <input type="text" id="cfName" name="name" placeholder="Your name"
+                 aria-label="Your name" autocomplete="name" required>
+          <input type="email" id="cfEmail" name="email" placeholder="Your email"
+                 aria-label="Your email" autocomplete="email" required>
+        </div>
+
+        <textarea id="cfMsg" name="message" rows="6" placeholder="Your message"
+                  aria-label="Your message" required></textarea>
+
+        <button class="btn" type="submit">Send Message</button>
+
+        <p class="form-note" id="formNote" role="status">
+          Opens your email app. Review and send the message there.
+        </p>
+      </form>
+
+      <div class="contact-direct">
+        <p>Prefer email? Reach me directly:</p>
+        <a class="direct-link" href="mailto:elaouni.mohammed.pro@gmail.com">elaouni.mohammed.pro@gmail.com</a>
+        <a class="direct-link" href="tel:+212652125740">+212 6 52 12 57 40</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Mohammed El Aouni</p>
+
+    <a class="to-top" href="#home" aria-label="Back to top">
+      <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 4l-8 8h5v8h6v-8h5z"></path>
+      </svg>
+    </a>
+  </footer>
+
+  <script>
+    window.addEventListener('submit', function (event) {
+      if (event.target.id !== 'contactForm') return;
+
+      event.preventDefault();
+      event.stopImmediatePropagation();
+
+      const fields = new FormData(event.target);
+      const recipient = document.querySelector('.contact-direct a[href^="mailto:"]').href;
+      const subject = 'Portfolio message from ' + fields.get('name');
+      const body = fields.get('message') + '\n\n' + fields.get('name') + '\n' + fields.get('email');
+
+      window.location.href = recipient
+        + '?subject=' + encodeURIComponent(subject)
+        + '&body=' + encodeURIComponent(body);
+    }, true);
+  </script>
+
+  <script src="script.js"></script>
 </body>
 </html>
