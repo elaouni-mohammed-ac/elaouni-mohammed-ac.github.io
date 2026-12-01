@@ -16,16 +16,82 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
+    /* Portrait et anneau animé */
     #home .photo-ring {
-      overflow: hidden;
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      place-items: center;
+      width: min(320px, 80vw);
+      height: auto;
+      aspect-ratio: 1;
+      border-radius: 50%;
     }
 
-    #home .photo-ring > img {
+    #home .photo-ring::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      pointer-events: none;
+      background: conic-gradient(
+        var(--accent, #00abf0),
+        transparent 40%,
+        var(--accent, #00abf0) 60%,
+        transparent
+      );
+      -webkit-mask: radial-gradient(
+        farthest-side,
+        transparent calc(100% - 10px),
+        black calc(100% - 9px)
+      );
+      mask: radial-gradient(
+        farthest-side,
+        transparent calc(100% - 10px),
+        black calc(100% - 9px)
+      );
+      animation: portrait-ring-turn 6s linear infinite;
+    }
+
+    #home .portrait-crop {
+      position: relative;
+      width: 90.625%;
+      aspect-ratio: 1;
+      overflow: hidden;
+      border-radius: 50%;
+      border: 4px solid var(--bg-2, transparent);
+      box-sizing: border-box;
+    }
+
+    #home .portrait-crop > img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
       object-fit: cover;
       transform: scale(1.12);
       transform-origin: 50% 42%;
     }
 
+    @keyframes portrait-ring-turn {
+      to {
+        transform: rotate(1turn);
+      }
+    }
+
+    @media (max-width: 960px) {
+      #home .photo-ring {
+        width: min(250px, 80vw);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #home .photo-ring::before {
+        animation: none;
+      }
+    }
+
+    /* Cartes de compétences */
     #skills .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
@@ -85,8 +151,14 @@
       <a href="#contact">Contact</a>
     </nav>
 
-    <button class="menu-btn" id="menuBtn" type="button"
-            aria-controls="navbar" aria-expanded="false" aria-label="Open menu">
+    <button
+      class="menu-btn"
+      id="menuBtn"
+      type="button"
+      aria-controls="navbar"
+      aria-expanded="false"
+      aria-label="Open menu"
+    >
       <span></span><span></span><span></span>
     </button>
   </header>
@@ -108,32 +180,40 @@
 
       <div class="btn-row">
         <a class="btn" href="mailto:elaouni.mohammed.pro@gmail.com">Contact Me</a>
-        <a class="btn btn-ghost" href="assets/CV_EL_AOUNI_Mohammed.pdf" download>Download CV (FR)</a>
+        <a class="btn btn-ghost" href="assets/CV_EL_AOUNI_Mohammed.pdf" download>
+          Download CV (FR)
+        </a>
       </div>
 
       <div class="socials">
-        <!-- LinkedIn -->
-        <a aria-label="LinkedIn"
-           href="https://www.linkedin.com/in/mohammed-el-aouni-2a277b335/"
-           target="_blank" rel="noopener">
+        <a
+          aria-label="LinkedIn"
+          href="https://www.linkedin.com/in/mohammed-el-aouni-2a277b335/"
+          target="_blank"
+          rel="noopener"
+        >
           <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path>
           </svg>
         </a>
 
-        <!-- GitHub -->
-        <a aria-label="GitHub"
-           href="https://github.com/elaouni-mohammed-ac"
-           target="_blank" rel="noopener">
+        <a
+          aria-label="GitHub"
+          href="https://github.com/elaouni-mohammed-ac"
+          target="_blank"
+          rel="noopener"
+        >
           <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.11-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.15c0 .3.2.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
           </svg>
         </a>
 
-        <!-- Medium -->
-        <a aria-label="Medium"
-           href="https://medium.com/@m.elaouni.etud"
-           target="_blank" rel="noopener">
+        <a
+          aria-label="Medium"
+          href="https://medium.com/@m.elaouni.etud"
+          target="_blank"
+          rel="noopener"
+        >
           <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <ellipse cx="6.5" cy="12" rx="6.5" ry="6.6"></ellipse>
             <ellipse cx="17" cy="12" rx="3.2" ry="6.2"></ellipse>
@@ -141,7 +221,6 @@
           </svg>
         </a>
 
-        <!-- Email -->
         <a aria-label="Email" href="mailto:elaouni.mohammed.pro@gmail.com">
           <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"></path>
@@ -150,10 +229,17 @@
       </div>
     </div>
 
+    <!-- L'anneau tourne autour de ce cadre. La photo reste fixe. -->
     <div class="home-photo reveal">
       <div class="photo-ring">
-        <img src="assets/photo.png" alt="Portrait of Mohammed El Aouni"
-             width="290" height="290">
+        <div class="portrait-crop">
+          <img
+            src="assets/photo.png"
+            alt="Portrait of Mohammed El Aouni"
+            width="290"
+            height="290"
+          >
+        </div>
       </div>
     </div>
   </section>
@@ -557,17 +643,36 @@
     <div class="contact-wrap reveal">
       <form class="contact-form" id="contactForm">
         <div class="field-row">
-          <input type="text" id="cfName" name="name" placeholder="Your name"
-                 aria-label="Your name" autocomplete="name" required>
-          <input type="email" id="cfEmail" name="email" placeholder="Your email"
-                 aria-label="Your email" autocomplete="email" required>
+          <input
+            type="text"
+            id="cfName"
+            name="name"
+            placeholder="Your name"
+            aria-label="Your name"
+            autocomplete="name"
+            required
+          >
+          <input
+            type="email"
+            id="cfEmail"
+            name="email"
+            placeholder="Your email"
+            aria-label="Your email"
+            autocomplete="email"
+            required
+          >
         </div>
 
-        <textarea id="cfMsg" name="message" rows="6" placeholder="Your message"
-                  aria-label="Your message" required></textarea>
+        <textarea
+          id="cfMsg"
+          name="message"
+          rows="6"
+          placeholder="Your message"
+          aria-label="Your message"
+          required
+        ></textarea>
 
         <button class="btn" type="submit">Send Message</button>
-
         <p class="form-note" id="formNote" role="status">
           Opens your email app. Review and send the message there.
         </p>
@@ -575,7 +680,9 @@
 
       <div class="contact-direct">
         <p>Prefer email? Reach me directly:</p>
-        <a class="direct-link" href="mailto:elaouni.mohammed.pro@gmail.com">elaouni.mohammed.pro@gmail.com</a>
+        <a class="direct-link" href="mailto:elaouni.mohammed.pro@gmail.com">
+          elaouni.mohammed.pro@gmail.com
+        </a>
         <a class="direct-link" href="tel:+212652125740">+212 6 52 12 57 40</a>
       </div>
     </div>
@@ -584,6 +691,7 @@
   <!-- Footer -->
   <footer class="footer">
     <p>© <span id="year">2026</span> Mohammed El Aouni</p>
+
     <a class="to-top" href="#home" aria-label="Back to top">
       <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
         <path d="M12 4l-8 8h5v8h6v-8h5z"></path>
