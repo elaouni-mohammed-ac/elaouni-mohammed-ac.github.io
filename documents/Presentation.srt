@@ -1,0 +1,140 @@
+1
+00:00:00,000 --> 00:00:02,840
+Bonjour, je m’appelle Mohammed EL AOUNI.
+
+2
+00:00:02,840 --> 00:00:06,500
+Je suis actuellement étudiant en deuxième année de master
+
+3
+00:00:06,500 --> 00:00:09,240
+en sécurité informatique et cryptologie
+
+4
+00:00:09,240 --> 00:00:12,720
+à la Faculté des sciences et techniques d’Al Hoceïma.
+
+5
+00:00:12,720 --> 00:00:15,220
+Passionné par la cybersécurité,
+
+6
+00:00:15,220 --> 00:00:19,020
+je m’intéresse particulièrement à la détection des menaces,
+
+7
+00:00:19,020 --> 00:00:23,410
+à la réponse aux incidents et à l’audit de sécurité.
+
+8
+00:00:23,410 --> 00:00:26,130
+Lors de mon stage chez ATLAS Digital,
+
+9
+00:00:26,130 --> 00:00:29,840
+j’ai travaillé sur la gestion des identités et des accès.
+
+10
+00:00:29,840 --> 00:00:35,490
+J’ai conçu et développé une solution d’authentification centralisée avec Keycloak,
+
+11
+00:00:35,490 --> 00:00:38,160
+en utilisant le protocole SAML,
+
+12
+00:00:38,160 --> 00:00:42,640
+permettant aux utilisateurs d’accéder à plusieurs applications
+
+13
+00:00:42,640 --> 00:00:45,010
+avec une seule authentification.
+
+14
+00:00:45,010 --> 00:00:47,990
+Parmi mes projets, j’ai réalisé un mini-SOC
+
+15
+00:00:47,990 --> 00:00:51,550
+en utilisant Wazuh comme solution SIEM
+
+16
+00:00:51,550 --> 00:00:54,740
+et Shuffle comme solution SOAR.
+
+17
+00:00:54,740 --> 00:00:59,040
+Ce projet m’a permis de centraliser les événements de sécurité,
+
+18
+00:00:59,040 --> 00:01:02,010
+de détecter des comportements suspects
+
+19
+00:01:02,010 --> 00:01:07,570
+et d’automatiser l’enregistrement des alertes avec VirusTotal,
+
+20
+00:01:07,570 --> 00:01:12,620
+ainsi que la création de tickets et l’envoi de notifications.
+
+21
+00:01:12,620 --> 00:01:15,450
+J’ai également réalisé un audit de sécurité
+
+22
+00:01:15,450 --> 00:01:19,650
+d’une plateforme e-commerce et de ses API REST.
+
+23
+00:01:19,650 --> 00:01:22,570
+En combinant l’analyse statique et dynamique
+
+24
+00:01:22,570 --> 00:01:25,340
+avec Semgrep et OWASP ZAP,
+
+25
+00:01:25,340 --> 00:01:31,090
+j’ai identifié et documenté plusieurs vulnérabilités de sécurité.
+
+26
+00:01:31,090 --> 00:01:36,175
+J’ai aussi développé mes compétences en sécurité des systèmes Windows,
+
+27
+00:01:36,175 --> 00:01:40,055
+des réseaux Wi-Fi et en analyse du trafic réseau.
+
+28
+00:01:40,055 --> 00:01:43,325
+Aujourd’hui, je cherche un stage de six mois
+
+29
+00:01:43,325 --> 00:01:45,460
+à partir de février,
+
+30
+00:01:45,460 --> 00:01:51,260
+dans les domaines du SOC, de l’audit ou de la cybersécurité.
+
+31
+00:01:51,260 --> 00:01:55,310
+Mon objectif est de mettre mes compétences en pratique,
+
+32
+00:01:55,310 --> 00:01:57,820
+de contribuer à des projets concrets
+
+33
+00:01:57,820 --> 00:02:03,810
+et de progresser aux côtés de professionnels expérimentés.
+
+34
+00:02:03,810 --> 00:02:10,890
+Je vous invite à découvrir mes projets et mes compétences à travers ce portfolio.
+
+35
+00:02:10,890 --> 00:02:15,630
+Merci pour votre attention et au plaisir d’échanger avec vous.
+

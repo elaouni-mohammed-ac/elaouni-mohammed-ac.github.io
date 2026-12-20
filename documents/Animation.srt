@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:02,840
+Bonjour, je m’appelle Mohammed EL AOUNI.
+
+2
+00:00:02,840 --> 00:00:06,500
+Je suis actuellement étudiant en deuxième année de master
+
+3
+00:00:06,500 --> 00:00:09,240
+en sécurité informatique et cryptologie
+
+4
+00:00:09,240 --> 00:00:12,720
+à la Faculté des sciences et techniques d’Al Hoceïma.
+
+5
+00:00:12,720 --> 00:00:15,440
+Lors de mon stage chez ATLAS Digital,
+
+6
+00:00:15,440 --> 00:00:19,150
+j’ai travaillé sur la gestion des identités et des accès.
+
+7
+00:00:19,150 --> 00:00:22,130
+Parmi mes projets, j’ai réalisé un mini-SOC
+
+8
+00:00:22,130 --> 00:00:25,690
+en utilisant Wazuh comme solution SIEM
+
+9
+00:00:25,690 --> 00:00:28,880
+et Shuffle comme solution SOAR.
+
+10
+00:00:28,880 --> 00:00:31,710
+J’ai également réalisé un audit de sécurité
+
+11
+00:00:31,710 --> 00:00:35,910
+d’une plateforme e-commerce et de ses API REST.
+
+12
+00:00:35,910 --> 00:00:38,830
+En combinant l’analyse statique et dynamique
+
+13
+00:00:38,830 --> 00:00:41,600
+avec Semgrep et OWASP ZAP,
+
+14
+00:00:41,600 --> 00:00:47,350
+j’ai identifié et documenté plusieurs vulnérabilités de sécurité.
+
+15
+00:00:47,350 --> 00:00:50,620
+Aujourd’hui, je cherche un stage de six mois
+
+16
+00:00:50,620 --> 00:00:52,755
+à partir de février,
+
+17
+00:00:52,755 --> 00:00:57,495
+Merci pour votre attention et au plaisir d’échanger avec vous.
+
